@@ -56,7 +56,7 @@
     ```sh
     python3 -m pip install matplotlib pandas
     ```
-4. **Ejecuta el Script, teniendo el archivo en la misma ruta que pones en el script**:
+4. **Ejecuta el Script, teniendo el archivo `.csv` en la misma ruta que pones en el script**:
     ```sh
     python3 plot_csv.py
     ```
