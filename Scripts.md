@@ -16,3 +16,11 @@ Este script se encarga de la integración de la conectividad via MQTT y no tiene
     - Los datos son enviados al broker MQTT y posteriormente mostrados en Grafana.
 - **Limitaciones**:
     - No es posible utilizar la librería `TFT_LCD` junto con la librería `rcpWifi`, por lo que este script no incluye una interfaz gráfica.
+## Plot_csv
+Este script en Python se utiliza para visualizar datos gráficamente de un archivo .csv con MatPlotLib y Pandas.
+
+- **Funcionalidad**:
+    - Lee los datos desde un archivo `.csv`.
+    - Utiliza las librerías `MatPlotLib` y `Pandas` para generar gráficos de los datos.
+
+
