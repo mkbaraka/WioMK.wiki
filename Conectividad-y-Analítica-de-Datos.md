@@ -17,3 +17,7 @@
     docker-compose up -d
     http://localhost:3000
     ```
+## Script en Python para visualizar datos de un archivo .csv
+- Bibliotecas (`matplotlib` y `pandas`) para la visualización de los datos obtenidos.
+- Análisis de datos mediante grafico y dashboard personalizado
+
