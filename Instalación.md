@@ -42,3 +42,22 @@
 ## Configuración del Servidor MQTT en el Wio Terminal
 1. **Modifica el archivo de configuración `wifi_mqtt.h` en el firmware del Wio Terminal**:
     - Introduce la dirección IP y el puerto de tu broker Mosquitto.
+
+## Configuracion de Script en python para visualizar los datos graficamente desde un archivo .csv con MatPlotLib y Pandas
+1. **Crea un entorno virtual, no es necesario pero si recomendado para no interferir con otros paquetes**:
+    ```sh
+    python3 -m venv venv
+    ```
+2. **Activa el entorno**:
+    ```sh
+    source venv/bin/activate
+    ```
+3. **Instala las bibliotecas necesarias (`matplotlib` y `pandas`). Esto solo es necesario la primera vez**:
+    ```sh
+    python3 -m pip install matplotlib pandas
+    ```
+4. **Ejecuta el Script, teniendo el archivo en la misma ruta que pones en el script**:
+    ```sh
+    python3 plot_csv.py
+    ```
+
